@@ -20,14 +20,6 @@ hl.monitor({
 	position = "0x0",
 	scale = "1",
 })
-
-hl.monitor({
-	output = "DP-2",
-	mode = "2560x1440@165",
-	position = "auto-right",
-	scale = "1",
-})
-
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
@@ -35,7 +27,7 @@ hl.monitor({
 -- Set programs that you use
 local terminal = "kitty"
 local fileManager = "dolphin"
-local menu = "wofi --show drun -i"
+local menu = "rofi -show drun  -multi-select"
 
 -------------------
 ---- AUTOSTART ----
@@ -116,7 +108,7 @@ hl.config({
 
 	decoration = {
 		rounding = 10,
-		rounding_power = 0,
+		rounding_power = 5,
 
 		-- Change transparency of focused and unfocused windows
 		active_opacity = 1.0,
