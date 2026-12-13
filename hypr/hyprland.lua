@@ -27,7 +27,8 @@ hl.monitor({
 -- Set programs that you use
 local terminal = "kitty"
 local fileManager = "dolphin"
-local menu = "rofi -show drun  -multi-select"
+-- local menu = "rofi -show drun  -multi-select"
+local menu = "wofi --show drun -i"
 
 -------------------
 ---- AUTOSTART ----
