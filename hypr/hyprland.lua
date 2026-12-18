@@ -41,7 +41,7 @@ local menu = "wofi --show drun -i"
 --
 hl.on("hyprland.start", function()
 	-- Applications
-	hl.exec_cmd(terminal)
+	hl.exec_cmd('kitty fish -c "fastfetch; exec fish"')
 	hl.exec_cmd("gsr-ui")
 
 	-- Polkit
