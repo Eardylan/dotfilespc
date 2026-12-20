@@ -26,7 +26,7 @@ hl.monitor({
 
 -- Set programs that you use
 local terminal = "kitty"
-local fileManager = "dolphin"
+local fileManager = "thunar"
 -- local menu = "rofi -show drun  -multi-select"
 local menu = "noctalia msg panel-toggle launcher"
 
@@ -42,10 +42,10 @@ local menu = "noctalia msg panel-toggle launcher"
 hl.on("hyprland.start", function()
 	-- Applications
 	hl.exec_cmd('kitty fish -c "fastfetch; exec fish"')
-	hl.exec_cmd("gsr-ui")
+	hl.exec_cmd("flatpak run com.dec05eba.gpu_screen_recorder")
 
 	-- Polkit
-	hl.exec_cmd("/usr/bin/lxqt-policykit-agent")
+	hl.exec_cmd("/usr/libexec/hyprpolkitagent")
 
 	-- Services and ecosystem utilites
 	--	hl.exec_cmd("wayle panel start")
