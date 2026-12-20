@@ -1,0 +1,120 @@
+[bar.default]
+end = [
+    "media",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+font_scale = 1.0999999828636646
+font_weight = 700
+margin_ends = 0
+radius = 0
+start = [ "launcher", "wallpaper", "workspaces", "tray" ]
+widget_spacing = 9
+
+[control_center.media]
+show_visualizer = false
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 660.0
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[shell]
+corner_radius_scale = 0.4000000059604645
+font_family = "Adwaita Mono"
+
+[theme]
+builtin = "Noctalia"
+source = "wallpaper"
+
+[wallpaper.default]
+path = "/home/dylan/Pictures/1781557657190588.png"
+
+[wallpaper.last]
+path = "/home/dylan/Pictures/1781557657190588.png"
+
+[wallpaper.monitors.DP-1]
+path = "/home/dylan/Pictures/1781557657190588.png"
+
+[widget.battery]
+enabled = false
+
+[widget.bluetooth]
+enabled = false
+
+[widget.brightness]
+enabled = false
+
+[widget.clipboard]
+enabled = false
+
+[widget.clock]
+format = "{:%a, %B %d, %I:%M %p}"
+timezone = "America/Chicago"
+
+[widget.wallpaper]
+enabled = false
+
+[widget.workspaces]
+capsule = false
+max_label_chars = 2
+scale = 1.35
