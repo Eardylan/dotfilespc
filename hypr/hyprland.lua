@@ -49,6 +49,7 @@ hl.on("hyprland.start", function()
 
 	-- Services and ecosystem utilites
 	--	hl.exec_cmd("wayle panel start")
+	hl.exec_cmd("noctalia")
 	--	hl.exec_cmd("hypridle")
 	--	hl.exec_cmd("wayland-pipewire-idle-inhibit")
 end)
@@ -254,6 +255,9 @@ hl.device({
 ---------------------
 
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
+
+-- Example: Toggle hyprlauncher when left Super is released alone
+hl.bind("Super_L", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"), { release = true })
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(mainMod .. " + return", hl.dsp.exec_cmd(terminal))
