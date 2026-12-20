@@ -28,7 +28,7 @@ hl.monitor({
 local terminal = "kitty"
 local fileManager = "dolphin"
 -- local menu = "rofi -show drun  -multi-select"
-local menu = "wofi --show drun -i"
+local menu = "noctalia msg panel-toggle launcher"
 
 -------------------
 ---- AUTOSTART ----
@@ -48,9 +48,9 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("/usr/bin/lxqt-policykit-agent")
 
 	-- Services and ecosystem utilites
-	hl.exec_cmd("wayle panel start")
-	hl.exec_cmd("hypridle")
-	hl.exec_cmd("wayland-pipewire-idle-inhibit")
+	--	hl.exec_cmd("wayle panel start")
+	--	hl.exec_cmd("hypridle")
+	--	hl.exec_cmd("wayland-pipewire-idle-inhibit")
 end)
 
 -------------------------------
