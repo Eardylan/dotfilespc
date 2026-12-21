@@ -275,7 +275,7 @@ hl.bind(mainMod .. " + P", hl.dsp.layout("togglesplit")) -- dwindle onlyi
 
 -- personal app binds --
 hl.bind(mainMod .. " +B", hl.dsp.exec_cmd("firefox"))
-hl.bind(mainMod .. " +S", hl.dsp.exec_cmd("spotify-launcher"))
+hl.bind(mainMod .. " +S", hl.dsp.exec_cmd("flatpak run com.spotify.Client"))
 -- hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m region"))
 hl.bind(
 	mainMod .. " + F",
