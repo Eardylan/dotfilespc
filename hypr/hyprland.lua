@@ -86,6 +86,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -----------------------
 
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
+require("quarter")
 hl.config({
 	general = {
 		gaps_in = 1,
@@ -105,7 +106,7 @@ hl.config({
 		-- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
 		allow_tearing = false,
 
-		layout = "dwindle",
+		layout = "lua:quarter",
 	},
 
 	decoration = {
